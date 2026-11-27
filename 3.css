@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background-color: #e9eaec;
+  color: black;
+  text-align: center;
+}
+h1 {
+  font-style: italic;
+  color: black;
+  margin: 0;
+}
+.verde {
+  color: #1b9a29;
+}
+h2 {
+  color: #1b9a29;
+}
+a {
+  color: #1b9a29;
+}
+b {
+  color: #1b9a29;
+}
+hr {
+  border-color: #8a8a8a;
+}
